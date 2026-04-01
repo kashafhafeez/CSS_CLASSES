@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Class 6 - Display & Position</title>
+
+    <style>
+        /* Block element */
+        
+        .block {
+            display: block;
+            width: 200px;
+            height: 50px;
+            background-color: lightblue;
+            margin-bottom: 10px;
+            text-align: center;
+            line-height: 50px;
+        }
+        /* Inline element */
+        
+        .inline {
+            display: inline;
+            width: 100px;
+            /* width not applied on inline */
+            height: 50px;
+            /* height not applied on inline */
+            background-color: lightgreen;
+            margin-right: 10px;
+        }
+        /* Inline-block element */
+        
+        .inline-block {
+            display: inline-block;
+            width: 100px;
+            height: 50px;
+            background-color: lightcoral;
+            margin-right: 10px;
+            text-align: center;
+            line-height: 50px;
+        }
+        /* Visibility */
+        
+        .visible {
+            visibility: visible;
+            /* element is visible */
+        }
+        
+        .hidden {
+            visibility: hidden;
+            /* element is hidden but space remains */
+        }
+        /* Overflow */
+        
+        .overflow-box {
+            width: 200px;
+            height: 50px;
+            border: 2px solid black;
+            overflow: scroll;
+            /* scroll appears if content exceeds box */
+        }
+        /* Positioning */
+        
+        .relative-box {
+            position: relative;
+            top: 10px;
+            left: 20px;
+            background-color: yellow;
+            padding: 10px;
+        }
+        
+        .absolute-box {
+            position: absolute;
+            top: 200px;
+            left: 300px;
+            background-color: orange;
+            padding: 10px;
+        }
+        
+        .fixed-box {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background-color: purple;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Display, Visibility & Position</h1>
+
+    <div class="block">Block Element</div>
+    <div class="inline">Inline 1</div>
+    <div class="inline">Inline 2</div>
+    <div class="inline-block">Inline-Block 1</div>
+    <div class="inline-block">Inline-Block 2</div>
+
+    <div class="visible">Visible Element</div>
+    <div class="hidden">Hidden Element (you can't see me)</div>
+
+    <div class="overflow-box">
+        This content is too long and will create a scroll bar if needed.
+    </div>
+
+    <div class="relative-box">Relative Positioned</div>
+    <div class="absolute-box">Absolute Positioned</div>
+    <div class="fixed-box">Fixed Box (bottom-right)</div>
+
+    <!--
+    display = block, inline, inline-block, none
+    visibility = visible / hidden
+    overflow = visible, hidden, scroll, auto
+    position = static, relative, absolute, fixed, sticky
+    top, bottom, left, right = coordinate with position
+    -->
+
+</body>
+
+</html>

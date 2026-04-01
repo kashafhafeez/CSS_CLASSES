@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Class 8 - Animations & Responsive</title>
+
+    <style>
+        /* Heading */
+        
+        h1 {
+            text-align: center;
+            color: navy;
+            margin-bottom: 30px;
+        }
+        /* Box with transition & transform */
+        
+        .transition-box {
+            width: 150px;
+            height: 150px;
+            background-color: lightcoral;
+            margin: 20px auto;
+            text-align: center;
+            line-height: 150px;
+            color: white;
+            transition: all 0.5s ease;
+            /* smooth change */
+        }
+        
+        .transition-box:hover {
+            transform: scale(1.2) rotate(15deg);
+            /* grow & rotate on hover */
+            background-color: orange;
+            /* color change on hover */
+        }
+        /* Animation example */
+        
+        @keyframes moveBox {
+            0% {
+                transform: translateX(0);
+                background-color: lightblue;
+            }
+            50% {
+                transform: translateX(200px);
+                background-color: lightgreen;
+            }
+            100% {
+                transform: translateX(0);
+                background-color: lightblue;
+            }
+        }
+        
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 20px auto;
+            animation: moveBox 4s infinite;
+            /* infinite animation */
+            text-align: center;
+            line-height: 100px;
+        }
+        /* Responsive design */
+        
+        .responsive-box {
+            width: 50%;
+            padding: 20px;
+            margin: 20px auto;
+            background-color: lightyellow;
+            text-align: center;
+            border: 2px solid orange;
+        }
+        
+        @media (max-width: 768px) {
+            .responsive-box {
+                width: 80%;
+                /* smaller screen adjustments */
+                padding: 15px;
+            }
+            .transition-box {
+                width: 120px;
+                height: 120px;
+                line-height: 120px;
+            }
+            .animated-box {
+                width: 80px;
+                height: 80px;
+                line-height: 80px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Animations & Responsive</h1>
+
+    <div class="transition-box">Hover Me</div>
+
+    <div class="animated-box">Move</div>
+
+    <div class="responsive-box">
+        I am responsive! Resize the browser to see me adjust.
+    </div>
+
+    <!--
+    transition = smooth change (color, size, transform)
+    transform = scale, rotate, move
+    @keyframes = animation frames
+    animation = element moves continuously
+    @media = responsive adjustments for screen size
+    -->
+
+</body>
+
+</html>
